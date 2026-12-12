@@ -50,6 +50,8 @@ h3 {
 .githubstats img {
   display: flex;
   flex-direction: row;
+  margin-left: 15px;
+  margin-right: 15px;
   margin-bottom: 15px; /* Adjust this value to make the gap bigger or smaller */
 }
 
